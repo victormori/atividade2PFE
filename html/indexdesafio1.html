@@ -6,19 +6,14 @@
     <title>Document</title>
 </head>
 <body>
-    <section id="criar-sua-senha">
-        <label>Crie sua Senha:</label>
-        <br>
-        <input type="password" id="criar-senha">
-        <br>
-        <button type="button" onclick="criar()">Criar Senha</button>
-        <p id="mensagem-de-criacao"></p>
-        <br>
-        <input type="password" id="repita-senha">
-        <br>
-        <button type="button" onclick="confirmar()">Confirmar senha</button>
-    </section>
-        <p id="mensagem-de-confirmacao"></p>
+    
+    <input type="password" id="senha1" placeholder="Digite a senha">
+    <br><br>
+    <input type="password" id="senha2" placeholder="Confirme a senha">
+    <br><br>
+    <button onclick="validar()">Validar</button>
+
+    <p id="mensagem"></p>
     <script src="/javascript/scriptdesafio1.js"></script>
 </body>
 </html>
